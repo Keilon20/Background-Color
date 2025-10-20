@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Colors</title>
+   <link rel="stylesheet" href="colors.css">
+ </head>
+  <body>
+
+
+	<div class="colors">
+    <button id="resetcolor">Reset</button>
+	  <button id="color1">Red</button>
+	  <button id="color2">Yellow</button>
+	  <button id="color3">Blue</button>
+	</div>
+
+  <script>
+    let reset = document.getElementById("resetcolor");
+    let red = document.getElementById("color1");
+    let yellow = document.getElementById("color2");
+    let blue = document.getElementById("color3");
+
+     function resetColor() {
+    
+      document.body.style.backgroundColor = "hsl(0, 0%, 83%)";
+
+    }
+
+     function redColor() {
+    
+      document.body.style.backgroundColor = "hsl(0, 100%, 30%)";
+
+    }
+
+    function yellowColor() {
+    
+      document.body.style.backgroundColor = "hsl(60, 100%, 50%)";
+
+    }
+
+    function blueColor() {
+    
+      document.body.style.backgroundColor = "hsl(240, 100%, 65%)";
+
+    }
+
+    red.addEventListener("click", redColor);
+
+    if (reset) reset.addEventListener("click", resetColor);
+    if (red) red.addEventListener("click", redColor);
+    if (yellow) yellow.addEventListener("click", yellowColor);
+    if (blue) blue.addEventListener("click", blueColor);
+   </script>
+	
+	</body>
+</html>

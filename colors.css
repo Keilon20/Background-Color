@@ -1,0 +1,76 @@
+body {
+background-color: hsl(0, 0%, 83%);
+}
+
+.colors {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 20vh;
+}
+
+button {
+  font-size: 20px;
+  height: 50px;
+  width: 100px;
+  margin: 20px;
+  border: none;
+  border-radius: 25px;
+}
+
+#resetcolor {
+  background-image: linear-gradient(to bottom, white, gray);
+  border: solid 0.5px black;
+  cursor: pointer;
+}
+
+#resetcolor:hover {
+  background-image: linear-gradient(to bottom, white, hsl(0, 0%, 30%));
+}
+
+#resetcolor:active {
+  background-image: linear-gradient(to bottom, white, hsl(0, 0%, 10%));
+}
+
+#color1 {
+  background-image: linear-gradient(to bottom, red, pink);
+  cursor: pointer;
+  border: solid 0.5px black;
+}
+
+#color1:hover {
+  background-image: linear-gradient(to bottom, red, rgba(255, 172, 220, 1));
+}
+
+#color1:active {
+  background-image: linear-gradient(to bottom, red, rgba(222, 28, 142, 1));
+}
+
+#color2 {
+  background-image: linear-gradient(to bottom, hsl(60, 100%, 50%), orange);
+  cursor: pointer;
+  border: solid 0.5px black;
+}
+
+#color2:hover {
+  background-image: linear-gradient(to bottom, yellow, rgba(231, 151, 0, 1));
+}
+
+#color2:active {
+  background-image: linear-gradient(to bottom, yellow, orangered);
+}
+
+#color3 {
+  background-image: linear-gradient(to bottom, hsl(240, 100%, 65%), deepskyblue);
+  cursor: pointer;
+  border: solid 0.5px black;
+}
+
+#color3:hover {
+  background-image: linear-gradient(to bottom, hsl(240, 100%, 60%), rgba(0, 177, 193, 1));
+}
+
+#color3:active {
+  background-image: linear-gradient(to bottom, blue, rgba(0, 144, 179, 1));
+}
